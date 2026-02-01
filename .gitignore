@@ -1,0 +1,15 @@
+# Ignore installers and zips
+*.exe
+*.zip
+
+# Ignore Git internal folders
+Git/
+
+# Ignore nested repos
+nba-stats-data-pipeline/
+
+# Ignore local copies
+database_24_25.csv
+
+# Ignore Python cache
+__pycache__/
